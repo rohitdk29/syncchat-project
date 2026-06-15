@@ -1,0 +1,54 @@
+/**
+ * Responsive — mobile drawer, tablet, touch targets.
+ *
+ * @package RT_Chat
+ */
+
+@media (max-width: 1024px) {
+  .rt-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .rt-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: min(88vw, var(--rt-sidebar-w));
+    z-index: 40;
+    transform: translateX(-100%);
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .rt-chat-app.rt-sidebar-open .rt-sidebar {
+    transform: translateX(0);
+    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.35);
+  }
+
+  .rt-group-panel,
+  .rt-profile-panel,
+  .rt-settings-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 35;
+    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.25);
+  }
+}
+
+@media (max-width: 640px) {
+  .rt-bubble {
+    max-width: 92%;
+  }
+
+  .rt-composer__row {
+    flex-direction: column;
+  }
+
+  .rt-btn,
+  .rt-icon-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "happy": ["happy", "joy", "great", "awesome", "love", "excellent", "wonderful", "amazing", "yay", "haha", "lol", "😊", "😄", "🎉", "❤️"],
+  "sad": ["sad", "sorry", "unhappy", "depressed", "miss", "cry", "hurt", "lonely", "😢", "😔", "💔"],
+  "angry": ["angry", "mad", "furious", "hate", "annoyed", "frustrated", "rage", "😤", "😡"],
+  "excited": ["excited", "wow", "can't wait", "pumped", "hype", "🔥", "🚀", "✨"]
+}

@@ -1,0 +1,31 @@
+/**
+ * Dark / light theme variables.
+ *
+ * @package RT_Chat
+ */
+
+[data-theme='dark'] {
+  --rt-bg: #0b1220;
+  --rt-panel: #111827;
+  --rt-panel-2: #1f2937;
+  --rt-text: #f8fafc;
+  --rt-muted: #94a3b8;
+  --rt-border: rgba(148, 163, 184, 0.15);
+  --rt-hover: rgba(59, 130, 246, 0.12);
+  --rt-input-bg: #0f172a;
+  --rt-sent: #2563eb;
+  --rt-received: #334155;
+}
+
+[data-theme='light'] {
+  --rt-bg: #f1f5f9;
+  --rt-panel: #ffffff;
+  --rt-panel-2: #e2e8f0;
+  --rt-text: #0f172a;
+  --rt-muted: #64748b;
+  --rt-border: rgba(15, 23, 42, 0.1);
+  --rt-hover: rgba(37, 99, 235, 0.08);
+  --rt-input-bg: #fff;
+  --rt-sent: #3b82f6;
+  --rt-received: #e2e8f0;
+}

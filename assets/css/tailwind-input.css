@@ -1,0 +1,21 @@
+/**
+ * Tailwind CSS source — run: npm run build:css
+ *
+ * @package RT_Chat
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .rt-field {
+    @apply block mb-3;
+  }
+  .rt-field span {
+    @apply block text-sm mb-1 opacity-80;
+  }
+  .rt-field input {
+    @apply w-full px-3 py-2 rounded-lg border-0 bg-slate-800 text-white;
+  }
+}

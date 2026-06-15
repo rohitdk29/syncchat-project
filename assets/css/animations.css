@@ -1,0 +1,125 @@
+/**
+ * Animations — messages, typing, toasts, skeletons.
+ *
+ * @package RT_Chat
+ */
+
+@keyframes rt-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rt-fade-out {
+  to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes rt-typing-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rt-pulse-online {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(34, 197, 94, 0);
+  }
+}
+
+.rt-animate-in {
+  animation: rt-fade-in 0.22s ease forwards;
+}
+
+.rt-animate-out {
+  animation: rt-fade-out 0.28s ease forwards;
+}
+
+.rt-typing::after {
+  content: ' ●●●';
+  animation: rt-typing-dot 1.2s infinite;
+}
+
+.rt-presence-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  margin-right: 0.35rem;
+  animation: rt-pulse-online 2s infinite;
+}
+
+.rt-skeleton {
+  background: linear-gradient(90deg, var(--rt-panel-2) 25%, var(--rt-hover) 50%, var(--rt-panel-2) 75%);
+  background-size: 200% 100%;
+  animation: rt-shimmer 1.2s infinite;
+  border-radius: 8px;
+}
+
+.rt-skeleton--row {
+  height: 52px;
+  margin: 0.35rem 0.75rem;
+}
+
+.rt-skeleton--bubble {
+  height: 48px;
+  width: 65%;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes rt-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.rt-is-loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.rt-toast {
+  padding: 0.65rem 1rem;
+  margin-top: 0.5rem;
+  border-radius: 10px;
+  background: var(--rt-panel-2);
+  color: var(--rt-text);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.rt-toast--success {
+  border-left: 4px solid #22c55e;
+}
+
+.rt-toast--error {
+  border-left: 4px solid #ef4444;
+}
+
+.rt-toast-root {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 100;
+}
